@@ -463,7 +463,7 @@ app.delete('/admin/api/delete_session/:id', (req, res) => {
 
 // ==================== 启动服务器 ====================
 
-const PORT = parseInt(process.env.PORT) || 8080;
+const PORT = process.env.PORT || 8080;
 app.listen(PORT, '0.0.0.0', () => {
     console.log('SBTI 服务器已启动!');
     console.log('端口: ' + PORT);
